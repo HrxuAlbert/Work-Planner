@@ -1,0 +1,32 @@
+appId: com.workplanner.app
+productName: Work Planner
+directories:
+  output: release
+  buildResources: resources
+files:
+  - out/**/*
+  - node_modules/better-sqlite3/**/*
+asar: true
+mac:
+  target:
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+  category: public.app-category.productivity
+  icon: resources/icon.png
+  hardenedRuntime: true
+dmg:
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications
+win:
+  target:
+    - nsis
+linux:
+  target:
+    - AppImage

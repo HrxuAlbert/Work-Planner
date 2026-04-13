@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+out/
+release/
+*.db
+.DS_Store
+.env
+*.dmg
+*.zip
+*.blockmap
