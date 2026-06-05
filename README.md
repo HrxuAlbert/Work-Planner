@@ -1,18 +1,27 @@
 # Work Planner
 
-A local-first desktop productivity tool for academic and professional work planning. Built with Electron + React + TypeScript.
+**Work Planner** is a local-first desktop tool for academic work planning, execution tracking, and research workflow management.
 
-## Features
+It is designed to help researchers and students organize long-term projects, daily tasks, deadlines, and execution records in a lightweight local environment.
 
-- **Task Management**: Create, edit, organize tasks with priorities, deadlines, effort estimates
-- **Project Organization**: Group tasks by project with color coding and deadline tracking
-- **Smart Planning**: Deterministic scheduling engine that generates daily/weekly plans respecting capacity limits
-- **Brain Dump Parsing**: Paste unstructured text, let AI (or basic parser) structure it into tasks
-- **Task Decomposition**: Break complex tasks into actionable subtasks
-- **Weekly Review**: Auto-generate progress reports and weekly summaries
-- **Recurring Tasks**: Support for daily/weekly/biweekly/monthly recurring tasks
-- **AI Integration**: OpenAI-compatible API and Ollama local LLM support
-- **Local First**: All data stored locally in SQLite, no cloud required
+## Motivation
+
+Academic research often involves multiple parallel projects, uncertain deadlines, fragmented tasks, and long feedback cycles. This tool was built to support a more structured research workflow, with an emphasis on planning, execution, and reflection rather than simple task listing.
+
+## Key Features
+
+* Local-first desktop application.
+* Task and project management for academic work.
+* Execution tracking for daily research routines.
+* SQLite-based local data storage.
+* Built with Electron, React, TypeScript, and SQLite.
+
+## Research Workflow Context
+
+This project is not a research paper artifact. Instead, it is a side engineering project for improving academic productivity and long-term research execution.
+
+It reflects my interest in building practical tools that support research planning, project management, and sustained execution across multiple academic tasks.
+
 
 ## Quick Start
 
